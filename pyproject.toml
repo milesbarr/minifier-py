@@ -45,7 +45,7 @@ classifiers = [
 minifier = "minifier.__main__:main"
 
 [project.urls]
-Homepage = "https://github.com/milesbarr/minifier"
+Homepage = "https://github.com/milesbarr/minifier-py"
 
 [tool.setuptools]
 packages = ["minifier"]

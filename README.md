@@ -24,14 +24,14 @@ web developers looking to optimize site performance.
 Install directly from GitHub:
 
 ```bash
-pip install git+https://github.com/milesbarr/minifier@main
+pip install git+https://github.com/milesbarr/minifier-py@main
 ```
 
 Or clone the repository and install locally:
 
 ```bash
-git clone https://github.com/milesbarr/minifier.git
-cd minifier
+git clone https://github.com/milesbarr/minifier-py.git
+cd minifier-py
 pip install .
 ```
 
